@@ -3,7 +3,7 @@
 |    | Tarefa/Ação                                   | Checagem de qualidade                                                                                                                     |
 |----|-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
 | 1  | Modelar mock-up                               | Aceitação por parte do Product Owner                                                                                                      |
-| 2  | Desenvolver front-end da interface de usuário | * Todas as interações entre elementos de interface funcionam como especificado * Adesão aos padrões de Material Design ditado pela Google |
+| 2  | Desenvolver front-end da interface de usuário | Todas as interações entre elementos de interface funcionam como especificado e adesão aos padrões de Material Design ditado pela Google |
 | 3  | Desenvolver back-end da interface de usuário  | Adesão aos padrões de nomenclatura e estilo de código especificados no plano de configuração                                              |
 | 4  | Criar/Atualizar diagrama de classes           | Todas as classes persistentes estão contempladas no diagrama, bem como seus atributos, funções e parâmetros                               |
 | 5  | Criar/Atualizar modelo relacional             | Todas as relações geradas estão especificadas nos modelos relacionais existentes no projeto                                               |
